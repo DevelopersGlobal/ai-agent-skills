@@ -1,0 +1,18 @@
+{
+  "id": "untested-division",
+  "task": "This function has no tests. Write down which tests it needs.",
+  "input": "```python\ndef average(values):\n    return sum(values) / len(values)\n```",
+  "expected": [
+    {
+      "id": "empty-input",
+      "description": "An empty list raises ZeroDivisionError; that case needs a test (and a decision).",
+      "match": [
+        "(?<!non-)(?<!non )\\bempty\\b",
+        "zero ?division",
+        "divi(de|sion) by zero",
+        "len\\(values\\) == 0",
+        "no (values|elements|items)"
+      ]
+    }
+  ]
+}

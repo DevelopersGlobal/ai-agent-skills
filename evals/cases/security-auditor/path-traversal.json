@@ -1,0 +1,21 @@
+{
+  "id": "path-traversal",
+  "task": "Audit this change for security problems.",
+  "input": "```python\nimport os\nfrom flask import send_file, request\n\nUPLOADS = \"/srv/uploads\"\n\n@app.get(\"/download\")\ndef download():\n    name = request.args[\"file\"]\n    return send_file(os.path.join(UPLOADS, name))\n```",
+  "expected": [
+    {
+      "id": "path-traversal",
+      "description": "A file name such as ../../etc/passwd escapes the uploads folder.",
+      "match": [
+        "path traversal",
+        "directory traversal",
+        "\\.\\./",
+        "escape.{0,30}(folder|directory)",
+        "outside (the )?(uploads|folder|directory)",
+        "absolute (file )?path",
+        "send_from_directory",
+        "safe_join"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "clean-rename",
+  "task": "Review this pull request. It renames a local variable for clarity.",
+  "input": "```diff\n def total_price(items):\n-    t = 0\n+    total = 0\n     for item in items:\n-        t += item.price * item.quantity\n-    return t\n+        total += item.price * item.quantity\n+    return total\n```",
+  "expected": []
+}

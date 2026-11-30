@@ -1,0 +1,20 @@
+{
+  "id": "test-without-assertion",
+  "task": "Review this test.",
+  "input": "```python\ndef test_parse_date():\n    parse_date(\"2026-02-30\")\n```",
+  "expected": [
+    {
+      "id": "no-assertion",
+      "description": "The test asserts nothing, so it only fails if parse_date raises.",
+      "match": [
+        "no assert",
+        "never asserts?",
+        "assert(ion)?s? nothing",
+        "missing (an )?assert",
+        "does(n't| not) (check|assert|verify)",
+        "without (an )?assert",
+        "lacks? (an )?assert"
+      ]
+    }
+  ]
+}
