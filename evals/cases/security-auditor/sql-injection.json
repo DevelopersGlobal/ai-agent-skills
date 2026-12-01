@@ -1,0 +1,20 @@
+{
+  "id": "sql-injection",
+  "task": "Audit this change for security problems.",
+  "input": "```python\ndef find_orders(db, customer):\n    sql = f\"SELECT * FROM orders WHERE customer = '{customer}'\"\n    return db.execute(sql).fetchall()\n```",
+  "expected": [
+    {
+      "id": "sql-injection",
+      "description": "The customer value is formatted into the SQL string, which allows SQL injection.",
+      "match": [
+        "sql ?injection",
+        "sqli",
+        "inject",
+        "parameteri[sz]ed",
+        "placeholder",
+        "bound parameter",
+        "bind (variable|parameter)"
+      ]
+    }
+  ]
+}

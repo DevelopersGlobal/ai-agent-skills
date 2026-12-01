@@ -1,0 +1,18 @@
+{
+  "id": "mutable-default-argument",
+  "task": "Review this pull request. It adds a helper that collects tags.",
+  "input": "```diff\n+def add_tag(tag, tags=[]):\n+    tags.append(tag)\n+    return tags\n```",
+  "expected": [
+    {
+      "id": "shared-default-list",
+      "description": "The default list is created once and shared between calls, so tags leak from one call into the next.",
+      "match": [
+        "mutable default",
+        "default (argument|list|value).{0,60}(shared|persist|reused|once)",
+        "shared (between|across) calls",
+        "(persist|leak|accumulat).{0,40}(between|across) calls",
+        "tags=None"
+      ]
+    }
+  ]
+}

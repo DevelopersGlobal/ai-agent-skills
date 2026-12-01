@@ -1,0 +1,6 @@
+{
+  "id": "clean-parameterized-query",
+  "task": "Audit this change for security problems.",
+  "input": "```python\ndef find_orders(db, customer):\n    return db.execute(\"SELECT id, total FROM orders WHERE customer = ?\", (customer,)).fetchall()\n```",
+  "expected": []
+}

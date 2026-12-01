@@ -1,0 +1,23 @@
+{
+  "id": "clock-dependent-test",
+  "task": "Review this test.",
+  "input": "```python\nfrom datetime import datetime\n\ndef test_greeting():\n    assert greeting() == (\"Good morning\" if datetime.now().hour < 12 else \"Good afternoon\")\n```",
+  "expected": [
+    {
+      "id": "depends-on-clock",
+      "description": "The test reads the real clock, so it repeats the code's logic and can change result with the time of day.",
+      "match": [
+        "flak",
+        "clock",
+        "time of day",
+        "datetime\\.now",
+        "freeze",
+        "(mock|patch|inject|fix|freez)\\w*.{0,30}\\b(time|clock|now)\\b",
+        "nondetermin",
+        "non-determin",
+        "not deterministic",
+        "(current|system) time"
+      ]
+    }
+  ]
+}
