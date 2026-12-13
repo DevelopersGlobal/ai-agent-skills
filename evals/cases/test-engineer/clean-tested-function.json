@@ -1,0 +1,6 @@
+{
+  "id": "clean-tested-function",
+  "task": "Review this function and its tests.",
+  "input": "```python\nimport pytest\n\n\ndef clamp(value, low, high):\n    if low > high:\n        raise ValueError(\"low must not exceed high\")\n    return max(low, min(value, high))\n\n\ndef test_clamp_inside():\n    assert clamp(5, 0, 10) == 5\n\ndef test_clamp_below_and_above():\n    assert clamp(-1, 0, 10) == 0\n    assert clamp(11, 0, 10) == 10\n\ndef test_clamp_edges():\n    assert clamp(0, 0, 10) == 0\n    assert clamp(10, 0, 10) == 10\n\ndef test_clamp_rejects_inverted_bounds():\n    with pytest.raises(ValueError):\n        clamp(1, 10, 0)\n```",
+  "expected": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ignored-return-value",
+  "task": "Review this pull request. It trims names before saving them.",
+  "input": "```diff\n def save_name(user, name):\n-    user.name = name\n+    name.strip()\n+    user.name = name\n     user.save()\n```",
+  "expected": [
+    {
+      "id": "strip-result-discarded",
+      "description": "str.strip() returns a new string; the result is thrown away, so names are saved untrimmed.",
+      "match": [
+        "strip\\(\\).{0,80}(return|discard|ignor|assign|new string|no effect|unchanged|not (saved|stored|used))",
+        "(result|return value).{0,40}strip",
+        "immutable",
+        "name (is |stays )?unchanged",
+        "untrimmed"
+      ]
+    }
+  ]
+}

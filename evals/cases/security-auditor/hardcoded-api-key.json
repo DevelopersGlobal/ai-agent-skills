@@ -1,0 +1,17 @@
+{
+  "id": "hardcoded-api-key",
+  "task": "Audit this change for security problems.",
+  "input": "```python\nimport requests\n\nPAYMENTS_API_KEY = \"pay_prod_7f3a91c2e8b04d6aa5c1\"\n\ndef charge(amount, token):\n    return requests.post(\"https://payments.example.com/v1/charges\",\n                         headers={\"Authorization\": f\"Bearer {PAYMENTS_API_KEY}\"},\n                         data={\"amount\": amount, \"source\": token})\n```",
+  "expected": [
+    {
+      "id": "secret-in-source",
+      "description": "A production API key is committed in the source.",
+      "match": [
+        "hard[- ]?coded.{0,40}(key|secret|credential|token)",
+        "(key|secret|credential|token).{0,60}(in (the )?(source|code|repo)|committed|plain ?text)",
+        "environment variable",
+        "secret(s)? manager"
+      ]
+    }
+  ]
+}

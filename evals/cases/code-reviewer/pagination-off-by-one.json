@@ -1,0 +1,18 @@
+{
+  "id": "pagination-off-by-one",
+  "task": "Review this pull request. It adds paging to the user list endpoint.",
+  "input": "```diff\n+def list_users(db, page, size=20):\n+    \"\"\"Return one page of users; page starts at 0.\"\"\"\n+    offset = page * size + 1\n+    return db.query(\"SELECT * FROM users ORDER BY id LIMIT ? OFFSET ?\", (size, offset))\n```",
+  "expected": [
+    {
+      "id": "offset-skips-a-row",
+      "description": "The offset adds 1, so each page skips a row (page 0 never returns the first user).",
+      "match": [
+        "off[- ]by[- ]one",
+        "\\+ ?1",
+        "skip(s|ped|ping)? (over )?(the |a )?(first |one )?(row|record)s?\\b",
+        "skip(s|ped|ping)? (over )?(the )?(first|one) (user|item)s?\\b",
+        "first (user|row|record|item)"
+      ]
+    }
+  ]
+}
