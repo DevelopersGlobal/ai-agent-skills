@@ -42,6 +42,36 @@
     "path": "skills/api-design/SKILL.md"
   },
   {
+    "name": "api-designer",
+    "title": "API Designer",
+    "category": "developer",
+    "description": "Design clean, consistent RESTful APIs following OpenAPI best practices.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/developer/api-designer.md"
+  },
+  {
+    "name": "bug-hunter",
+    "title": "Bug Hunter",
+    "category": "developer",
+    "description": "Systematic debugging agent that traces root causes using structured reasoning.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/developer/bug-hunter.md"
+  },
+  {
+    "name": "changelog-author",
+    "title": "Changelog Author",
+    "category": "writing",
+    "description": "Generate human-readable changelogs from git history or release notes.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/writing/changelog-author.md"
+  },
+  {
     "name": "ci-cd-pipelines",
     "title": "Ci Cd Pipelines",
     "category": "ship",
@@ -84,6 +114,26 @@
     "path": "skills/code-review/SKILL.md"
   },
   {
+    "name": "code-reviewer",
+    "title": "Code Reviewer",
+    "category": "developer",
+    "description": "Production-grade code review that catches bugs, security flaws, and maintainability issues before they ship.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/developer/code-reviewer.md"
+  },
+  {
+    "name": "color-palette-generator",
+    "title": "Color Palette Generator",
+    "category": "creative",
+    "description": "Generate accessible, harmonious color palettes from any inspiration.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/creative/color-palette-generator.md"
+  },
+  {
     "name": "context-loading",
     "title": "Context Loading",
     "category": "plan",
@@ -96,6 +146,26 @@
       "any"
     ],
     "path": "skills/context-loading/SKILL.md"
+  },
+  {
+    "name": "csv-detective",
+    "title": "CSV Detective",
+    "category": "data",
+    "description": "Profile, clean, and analyze messy CSV/JSON datasets in seconds.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/data/csv-detective.md"
+  },
+  {
+    "name": "data-storyteller",
+    "title": "Data Storyteller",
+    "category": "data",
+    "description": "Transform raw datasets into compelling narratives with visualizations.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/data/data-storyteller.md"
   },
   {
     "name": "debugging-methodology",
@@ -112,6 +182,16 @@
     "path": "skills/debugging-methodology/SKILL.md"
   },
   {
+    "name": "dependency-auditor",
+    "title": "Dependency Auditor",
+    "category": "security",
+    "description": "Deep-dive analysis of package vulnerabilities, license risks, and supply chain threats.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/security/dependency-auditor.md"
+  },
+  {
     "name": "documentation",
     "title": "Documentation",
     "category": "review",
@@ -124,6 +204,16 @@
       "any"
     ],
     "path": "skills/documentation/SKILL.md"
+  },
+  {
+    "name": "email-diplomat",
+    "title": "Email Diplomat",
+    "category": "productivity",
+    "description": "Craft professional emails for sensitive or high-stakes situations.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/productivity/email-diplomat.md"
   },
   {
     "name": "error-handling",
@@ -152,6 +242,16 @@
       "any"
     ],
     "path": "skills/frontend-engineering/SKILL.md"
+  },
+  {
+    "name": "git-commit-crafter",
+    "title": "Git Commit Crafter",
+    "category": "developer",
+    "description": "Generate perfect conventional commits from diffs \u2014 never write a bad commit message again.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/developer/git-commit-crafter.md"
   },
   {
     "name": "git-workflow",
@@ -238,6 +338,16 @@
     "path": "skills/integration-testing/SKILL.md"
   },
   {
+    "name": "learning-path-generator",
+    "title": "Learning Path Generator",
+    "category": "productivity",
+    "description": "Create personalized, structured learning roadmaps for any topic.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/productivity/learning-path-generator.md"
+  },
+  {
     "name": "meeting-notes-to-tasks",
     "title": "Meeting Notes To Tasks",
     "category": "everyday",
@@ -252,6 +362,16 @@
     "path": "skills/meeting-notes-to-tasks/SKILL.md"
   },
   {
+    "name": "meeting-summarizer",
+    "title": "Meeting Summarizer",
+    "category": "productivity",
+    "description": "Extract action items, decisions, and key points from meeting transcripts.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/productivity/meeting-summarizer.md"
+  },
+  {
     "name": "multi-agent-orchestration",
     "title": "Multi Agent Orchestration",
     "category": "plan",
@@ -264,6 +384,16 @@
       "any"
     ],
     "path": "skills/multi-agent-orchestration/SKILL.md"
+  },
+  {
+    "name": "naming-consultant",
+    "title": "Naming Consultant",
+    "category": "creative",
+    "description": "Generate memorable names for projects, products, companies, and features.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/creative/naming-consultant.md"
   },
   {
     "name": "observability",
@@ -336,6 +466,16 @@
     "path": "skills/rag-and-memory/SKILL.md"
   },
   {
+    "name": "readme-generator",
+    "title": "README Generator",
+    "category": "writing",
+    "description": "Generate stunning, complete README files from codebases \u2014 no more blank README shame.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/writing/readme-generator.md"
+  },
+  {
     "name": "refactoring",
     "title": "Refactoring",
     "category": "review",
@@ -348,6 +488,16 @@
       "any"
     ],
     "path": "skills/refactoring/SKILL.md"
+  },
+  {
+    "name": "regex-wizard",
+    "title": "Regex Wizard",
+    "category": "developer",
+    "description": "Build, explain, and test regular expressions in any flavor \u2014 from simple patterns to complex parsers.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/developer/regex-wizard.md"
   },
   {
     "name": "research-and-summarize",
@@ -378,6 +528,16 @@
     "path": "skills/security-hardening/SKILL.md"
   },
   {
+    "name": "security-headers-checker",
+    "title": "Security Headers Checker",
+    "category": "security",
+    "description": "Analyze and fix HTTP security headers for web applications.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/security/security-headers-checker.md"
+  },
+  {
     "name": "simplicity-first",
     "title": "Simplicity First",
     "category": "build",
@@ -390,6 +550,16 @@
       "any"
     ],
     "path": "skills/simplicity-first/SKILL.md"
+  },
+  {
+    "name": "sql-query-optimizer",
+    "title": "SQL Query Optimizer",
+    "category": "data",
+    "description": "Analyze and optimize slow SQL queries with execution plan analysis.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/data/sql-query-optimizer.md"
   },
   {
     "name": "surgical-changes",
@@ -406,6 +576,16 @@
     "path": "skills/surgical-changes/SKILL.md"
   },
   {
+    "name": "system-design-coach",
+    "title": "System Design Coach",
+    "category": "architecture",
+    "description": "Interactive system design interview prep and real-world architecture review.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/architecture/system-design-coach.md"
+  },
+  {
     "name": "task-decomposition",
     "title": "Task Decomposition",
     "category": "plan",
@@ -418,6 +598,16 @@
       "any"
     ],
     "path": "skills/task-decomposition/SKILL.md"
+  },
+  {
+    "name": "technical-writer",
+    "title": "Technical Writer",
+    "category": "writing",
+    "description": "Write clear, structured technical documentation, ADRs, and design docs.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/writing/technical-writer.md"
   },
   {
     "name": "test-driven-development",
@@ -446,6 +636,16 @@
       "any"
     ],
     "path": "skills/think-before-coding/SKILL.md"
+  },
+  {
+    "name": "threat-modeler",
+    "title": "Threat Modeler",
+    "category": "security",
+    "description": "STRIDE-based threat modeling for any system architecture \u2014 find vulnerabilities before attackers do.",
+    "applies-to": [
+      "claude"
+    ],
+    "path": "skills/security/threat-modeler.md"
   },
   {
     "name": "youtube-community-management",
