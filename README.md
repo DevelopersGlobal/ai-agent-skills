@@ -147,6 +147,7 @@ curl https://raw.githubusercontent.com/DevelopersGlobal/ai-agent-skills/main/ski
 ### 🌟 Everyday — Productivity Skills
 | Skill | Description |
 |-------|-------------|
+| [asia-pacific-health-triage](skills/asia-pacific-health-triage/SKILL.md) | Non-diagnostic Asia-Pacific BMI/clinical reference, red-flag check, and MCP care lookup |
 | [code-explanation](skills/code-explanation/SKILL.md) | Get clear, layered explanations of unfamiliar code |
 | [meeting-notes-to-tasks](skills/meeting-notes-to-tasks/SKILL.md) | Convert meeting notes into structured action items |
 | [research-and-summarize](skills/research-and-summarize/SKILL.md) | Distill complex topics into actionable summaries |

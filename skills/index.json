@@ -42,6 +42,20 @@
     "path": "skills/api-design/SKILL.md"
   },
   {
+    "name": "asia-pacific-health-triage",
+    "title": "Asia Pacific Health Triage",
+    "category": "everyday",
+    "description": "Structure non-diagnostic health information, apply WHO Asia-Pacific BMI cutoffs, screen red-flag symptoms, and query read-only Vietnam care directories via zero-auth MCP.",
+    "applies-to": [
+      "claude",
+      "gemini",
+      "cursor",
+      "copilot",
+      "any"
+    ],
+    "path": "skills/asia-pacific-health-triage/SKILL.md"
+  },
+  {
     "name": "ci-cd-pipelines",
     "title": "Ci Cd Pipelines",
     "category": "ship",
